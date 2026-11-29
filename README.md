@@ -1,30 +1,24 @@
 # AutoCare — Smart Vehicle Maintenance & Expense Management
 
-نظام ذكي متكامل لإدارة وصيانة المركبات، التنبؤ بمواعيد الخدمة، حساب تكاليف التشغيل والملكية، وتتبع استهلاك الوقود والمسافات مع تقارير وإحصائيات تفصيلية.
+A desktop application for vehicle maintenance scheduling, mileage intelligence, expense tracking, and total cost of ownership (TCO) analytics.
 
----
+## Download (Windows)
 
-## 📥 تحميل البرنامج (Windows)
+Download the Windows installer (`.exe`):
 
-البرنامج متاح للتحميل كملف تنفيذي قابل للتثبيت لنظام Windows:
+- **[Download AutoCare.Setup.1.0.0.exe](https://github.com/ikhader97/autocare/releases/download/v1.0.0/AutoCare.Setup.1.0.0.exe)**
 
-🔗 **[تحميل AutoCare Setup 1.0.0.exe](https://github.com/ikhader97/autocare/releases/download/v1.0.0/AutoCare.Setup.1.0.0.exe)**
+All releases: [Releases](https://github.com/ikhader97/autocare/releases)
 
-*(يمكنك أيضاً تنزيل ملف التثبيت من قسم [Releases](https://github.com/ikhader97/autocare/releases))*
-
----
-
-## 📸 لقطات الشاشة (Screenshots)
+## Screenshots
 
 ![AutoCare Dashboard](screenshots/dashboard.png)
 
----
+## Features
 
-## ✨ المميزات الرئيسية
-
-- **لوحة تحكم ذكية**: مؤشر صحة المركبة، التنبيهات القادمة، وملخص المصاريف والتكلفة.
-- **إدارة أسطول وسيارات متعددة**: تفاصيل المحرك، ناقل الحركة، وثائق التأمين، والاستمارة والضمان.
-- **جدولة الصيانة وتنبؤات الفترات**: حساب ذكي لمواعيد تغيير الزيوت، الفلاتر، المكابح، والإطارات حسب المسافة أو الزمن.
-- **تتبع النفقات والتكلفة الإجمالية (TCO)**: تسجيل الوقود، الصيانة، التأمين، وحساب تكلفة الكيلومتر بدقة.
-- **ذكاء المسافات المقطوعة (Mileage Intelligence)**: كشف الأخطاء والتلاعب في قراءة العداد، وحساب المعدلات الشهرية والسنوية.
-- **تقارير وتصدير البيانات**: تصدير تقارير PDF وإكسيل (XLSX/CSV) ونسخ احتياطي محلي لقاعدة البيانات.
+- **Dashboard**: Vehicle health score, upcoming maintenance alerts, and expense overview.
+- **Multi-Vehicle Management**: Track engine specs, transmission, warranty, insurance, and registration expirations.
+- **Predictive Maintenance**: Mileage-based, time-based, and combined ("whichever comes first") service intervals.
+- **Expense & TCO Tracking**: Categorized expenses, recurring costs, and cost-per-kilometer analytics.
+- **Mileage Intelligence**: Odometer history, rolling averages, and anomaly detection.
+- **Reports & Backups**: Export to PDF, XLSX, CSV, JSON, and local SQLite backups.
