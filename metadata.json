@@ -1,0 +1,6 @@
+{
+  "name": "AutoCare",
+  "description": "Smart vehicle maintenance, predictive scheduling, mileage intelligence, and total cost of ownership management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
